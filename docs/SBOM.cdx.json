@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "ai-game-studio-v5-build",
+      "version": "5.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "litellm[proxy]",
+      "version": "1.78.0"
+    },
+    {
+      "type": "library",
+      "name": "openai",
+      "version": "1.109.1"
+    },
+    {
+      "type": "library",
+      "name": "google-genai",
+      "version": "3.3.0"
+    },
+    {
+      "type": "library",
+      "name": "google-play-scraper",
+      "version": "1.2.7"
+    },
+    {
+      "type": "library",
+      "name": "huggingface_hub",
+      "version": "0.34.4"
+    },
+    {
+      "type": "library",
+      "name": "pypdf",
+      "version": "5.4.0"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "game_install.apk",
+      "sha256": "fcff8e070fb014d76db70eaa9da9e3b90dc78907196c20f84e195c2933eafc60",
+      "size_bytes": 3381
+    },
+    {
+      "name": "game_release.aab",
+      "sha256": "1f3785a72902422b43af40e4768415cb95d49b4b2afbd44c4b38ce4c1d08e51f",
+      "size_bytes": 3423
+    }
+  ]
+}

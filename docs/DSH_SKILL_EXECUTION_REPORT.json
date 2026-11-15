@@ -1,0 +1,6 @@
+{
+  "status": "BLOCKED_DSH_CLI_NOT_INSTALLED",
+  "harness": "@deepseek-ai/dsh",
+  "secrets_logged": false,
+  "generated_by_live_api": false
+}

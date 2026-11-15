@@ -1,0 +1,46 @@
+{
+  "schema_version": "5.0.0",
+  "engine_version": "4.7.2",
+  "coding_harness": "deepseek-harness",
+  "mandatory_skill_pack": "gamedev-skills/awesome-gamedev-agent-skills",
+  "permanent_godot_builder": "htdt/godogen",
+  "multi_hit_objects": [],
+  "levels_required": [
+    1,
+    8,
+    16,
+    30
+  ],
+  "levels_implemented": [],
+  "all_levels_implemented": [],
+  "endless_chunks_required": [],
+  "chunk_length_meters": 0.0,
+  "seam_gap_meters": 0.0,
+  "qa_video_suites": [
+    "ui_shop",
+    "mechanics_lab",
+    "multi_levels",
+    "save_ads_and_edge"
+  ],
+  "save_schema_version": 5,
+  "evidence_tag": "SPECIFICATION_ONLY_PENDING_LIVE_DSH_CODEGEN",
+  "levels_target": 30,
+  "mechanics": {
+    "board": "8x8",
+    "tray_pieces": 3,
+    "rotation": false,
+    "placement": "strict non-overlap",
+    "clears": [
+      "completed_rows",
+      "completed_columns"
+    ],
+    "self_test_required": [
+      "legal_placement",
+      "invalid_overlap_rejected",
+      "row_clear",
+      "column_clear",
+      "score_progression",
+      "level_progression"
+    ]
+  }
+}

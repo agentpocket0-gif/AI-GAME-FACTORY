@@ -1,0 +1,1 @@
+# BLOCK PUZZLE MECHANICS CONTRACT\n\n- Board: 8x8\n- Tray: 3 pieces\n- Rotation: disabled\n- Placement: strict legal placement with overlap rejection\n- Clears: completed rows and columns\n- Campaign target: 30 finite original levels\n- QA milestones: 1, 8, 16, 30\n- Evidence: specification only until DSH generation and runtime QA pass\n

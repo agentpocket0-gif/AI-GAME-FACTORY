@@ -1,0 +1,7 @@
+# Pinned production dependencies for AI Game Studio V5.0
+litellm[proxy]==1.78.0
+openai==1.109.1
+google-genai==3.3.0
+google-play-scraper==1.2.7
+huggingface_hub==0.34.4
+pypdf==5.4.0

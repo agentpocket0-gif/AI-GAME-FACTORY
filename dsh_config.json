@@ -1,0 +1,123 @@
+{
+  "harness": "deepseek-harness",
+  "mode": "primary_and_only_coding_agent",
+  "opencode_enabled": false,
+  "shared_free_model_plugin_enabled": false,
+  "coding_route": {
+    "harness_cli": "dsh",
+    "profile": "headless",
+    "provider": "studio-nim",
+    "model": "studio-coder",
+    "base_url": "http://127.0.0.1:4000/v1",
+    "api_protocol": "openai-completions",
+    "credential_env": "LITELLM_MASTER_KEY"
+  },
+  "nvidia_starred_models": {
+    "architecture": [
+      "moonshotai/kimi-k3.1-pro",
+      "nvidia/nemotron-3-ultra-550b-a55b",
+      "nvidia/nemotron-4-340b-instruct"
+    ],
+    "coding_and_polish": [
+      "nvidia/nemotron-3-super-120b-a12b",
+      "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "nvidia/nemotron-nano-3-30b-a3b",
+      "google/gemma-4-31b-it"
+    ],
+    "specialist_only": [
+      "nvidia/nemotron-4-340b-reward",
+      "nvidia/nemotron-3.5-content-safety",
+      "nvidia/nemotron-3-embed-1b"
+    ],
+    "multimodal_video_audio_qa": [
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    ]
+  },
+  "decision_model": {
+    "provider": "google",
+    "model": "gemini-decision-1",
+    "daily_request_limit": 10000,
+    "requests_per_minute": 200,
+    "tokens_per_minute": 20000,
+    "roles": [
+      "skill_and_privacy_routing",
+      "polish_rubric_scoring",
+      "play_store_policy_yes_no_gate"
+    ],
+    "cannot_do": "Decision evaluation only; it does not generate game source code."
+  },
+  "video_audio_qa": {
+    "gemini_models_order": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-2.5-flash"
+    ],
+    "nvidia_fallback": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "fail_closed_when_configured_apis_do_not_return_explicit_pass": true
+  },
+  "skills": {
+    "permanent": [
+      {
+        "name": "awesome-gamedev-agent-skills",
+        "repository": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+      },
+      {
+        "name": "godogen",
+        "repository": "https://github.com/htdt/godogen"
+      },
+      {
+        "name": "cloudflare-security-audit-skill",
+        "repository": "https://github.com/cloudflare/security-audit-skill"
+      }
+    ],
+    "temporary": [
+      {
+        "name": "replica-skill",
+        "repository": "https://github.com/Jakeschincariol/replica-skill"
+      },
+      {
+        "name": "craft-anything",
+        "repository": "https://github.com/storytold/craft-anything"
+      }
+    ],
+    "standby": [
+      {
+        "name": "rea-agents",
+        "repository": "https://github.com/morluto/rea",
+        "enabled_by_default": false,
+        "order_control": "USE_REA"
+      }
+    ]
+  },
+  "pipeline": {
+    "godot_version": "4.7.2-stable",
+    "android_target_sdk": 36,
+    "disk_cleanup_gb_minimum": 25,
+    "virtual_display": "2560x2560x24",
+    "rendering_driver": "opengl3",
+    "software_renderer": "llvmpipe",
+    "audio": "PulseAudio",
+    "qa_capture": "Movie Maker --write-movie",
+    "qa_suites": [
+      "ui_shop",
+      "mechanics_lab",
+      "multi_levels",
+      "save_ads_and_edge"
+    ],
+    "camera_angles": 4,
+    "automatic_rollback_attempts": 3
+  },
+  "game_order": {
+    "game_id": "block_juggle_cleanroom_01",
+    "mode": "new_game",
+    "category": "level_by_level",
+    "genre": "block_puzzle",
+    "use_rea": false,
+    "playstore_reference_link": "https://play.google.com/store/apps/details?id=com.block.juggle"
+  },
+  "security": {
+    "never_write_api_keys_to_logs_or_reports": true,
+    "never_embed_private_api_keys_into_apk_or_aab": true,
+    "no_proprietary_reference_assets_or_source_reuse": true
+  }
+}

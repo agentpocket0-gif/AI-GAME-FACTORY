@@ -1,0 +1,15 @@
+{
+  "active_skill": "Jakeschincariol/replica-skill (replica-entrepreneur)",
+  "total_reviews_examined": 0,
+  "source_coverage": "Offline/unavailable in current environment (No module named 'google_play_scraper')",
+  "language": "en",
+  "pii_scrubbed": true,
+  "complaint_frequency_by_category": {},
+  "top_player_loves_samples": [],
+  "complaint_samples": {},
+  "confidence": "UNKNOWN",
+  "research_limitations": [
+    "Platform APIs cap review retrieval to recent accessible batches rather than all historical reviews.",
+    "Sentiment/keyword classification reflects observed sample only."
+  ]
+}

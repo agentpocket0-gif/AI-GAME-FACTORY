@@ -1,0 +1,120 @@
+{
+  "schema_version": "5.0.0",
+  "game_id": "block_juggle_cleanroom_01",
+  "genre": "block_puzzle",
+  "category": "level_by_level",
+  "engine": "Godot 4.7.2 Stable (gl_compatibility, Dynamic Target SDK 36)",
+  "coding_harness": "DeepSeek Harness (dsh) as the sole coding agent, routed to private NVIDIA NIM",
+  "core_gameplay_loop": {
+    "second_to_second": "Choose one of three pieces, place it legally on an 8x8 board, and clear completed rows or columns.",
+    "minute_to_minute": "Complete varied original finite levels with fair difficulty increases, combo scoring and clear feedback.",
+    "session_to_session": "Resume saved progress, unlock rewards, and complete a finite 30-level campaign; there is no endless-map structure."
+  },
+  "retention_architecture": {
+    "first_60_seconds": "Interactive placement tutorial, visible legal-placement guidance, and a complete first puzzle.",
+    "5_to_15_minutes": "Introduce new original piece combinations and board patterns while teaching row and column clears.",
+    "15_to_30_minutes": "Increase challenge with distinct board layouts and score goals.",
+    "30_plus_minutes": "Finish the finite level campaign and replay levels for improved scores."
+  },
+  "mechanics_and_math": {
+    "schema_version": "5.0.0",
+    "engine_version": "4.7.2",
+    "coding_harness": "deepseek-harness",
+    "mandatory_skill_pack": "gamedev-skills/awesome-gamedev-agent-skills",
+    "permanent_godot_builder": "htdt/godogen",
+    "multi_hit_objects": [],
+    "levels_required": [
+      1,
+      8,
+      16,
+      30
+    ],
+    "levels_implemented": [],
+    "all_levels_implemented": [],
+    "endless_chunks_required": [],
+    "chunk_length_meters": 0.0,
+    "seam_gap_meters": 0.0,
+    "qa_video_suites": [
+      "ui_shop",
+      "mechanics_lab",
+      "multi_levels",
+      "save_ads_and_edge"
+    ],
+    "save_schema_version": 5,
+    "evidence_tag": "SPECIFICATION_ONLY_PENDING_LIVE_DSH_CODEGEN",
+    "levels_target": 30,
+    "mechanics": {
+      "board": "8x8",
+      "tray_pieces": 3,
+      "rotation": false,
+      "placement": "strict non-overlap",
+      "clears": [
+        "completed_rows",
+        "completed_columns"
+      ],
+      "self_test_required": [
+        "legal_placement",
+        "invalid_overlap_rejected",
+        "row_clear",
+        "column_clear",
+        "score_progression",
+        "level_progression"
+      ]
+    }
+  },
+  "economy_and_monetization": {
+    "starting_coins": 250,
+    "shop_reward_unlock_cost": 25,
+    "opt_in_rewarded_ad_coins": 50,
+    "callback_security": "Verified strictly via _on_rewarded_ad_earned_reward & _on_purchase_acknowledged"
+  },
+  "ui_ux_specification": {
+    "schema_version": "5.0.0",
+    "mapper_source": "docs/UI_ELEMENT_AND_INTERACTION_MAP.json",
+    "mapper_mode": "DYNAMIC_AST_TSCN_IMAGE_AND_APK_PARSER",
+    "safe_area_margins_px": {
+      "margin_left": 36,
+      "margin_right": 36,
+      "margin_top": 48,
+      "margin_bottom": 48
+    },
+    "min_button_touch_size_px": {
+      "width_px": 180,
+      "height_px": 56
+    },
+    "extracted_theme_colors_hex": [
+      "#0F1729",
+      "#142E5C",
+      "#1C3D7A",
+      "#2957A3",
+      "#407AC7",
+      "#61B8FF",
+      "#F2F2FF",
+      "#F7FCFF"
+    ],
+    "screens_count": 12,
+    "screens": [
+      "MainMenu",
+      "LoadingScreen",
+      "GameplayHUD",
+      "PauseMenu",
+      "Settings",
+      "Shop",
+      "Inventory",
+      "Rewards",
+      "LevelSelection",
+      "WinLoseScreen",
+      "Profile",
+      "DailyRewards"
+    ],
+    "navigation_transitions_count": 28,
+    "evidence_tag": "VERIFIED"
+  },
+  "asset_pipeline_summary": {
+    "licensed_adaptations": 1,
+    "original_3d_generators": 4,
+    "original_2d_icons": 4,
+    "original_audio_wavs": 4
+  },
+  "evidence_status": "Specification only; source implementation must pass live DSH, Godot and QA gates."
+}

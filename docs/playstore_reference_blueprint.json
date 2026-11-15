@@ -1,0 +1,13 @@
+{
+  "status": "OFFLINE_FALLBACK",
+  "confidence": "UNKNOWN",
+  "reference_package_DO_NOT_COPY_NAME": "com.block.juggle",
+  "forbidden_trademarks": [
+    "com.block.juggle"
+  ],
+  "genre": "Unknown (Offline)",
+  "public_description_mechanics": "Live Play Store fetch unavailable in current environment: No module named 'google_play_scraper'",
+  "reference_screenshot_urls": [],
+  "user_complaints_to_fix_in_our_game": [],
+  "strict_legal_rule": "100% CLEAN-ROOM MANDATE: Never use any trademarked names, character names, logos, textures, or 3D models from the reference game. Generate 100% original procedural 3D characters, meshes, shaders, UI, and audio inside Godot 4.7.2."
+}
